@@ -1,7 +1,6 @@
 #include "pch.h"
 #include "CppUnitTest.h"
-#include "C:\Users\nanni\source\repos\function-calculator\lab2ustymenko.cpp"
-
+#include "../lab2ustymenko.cpp"
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace UnitTests
